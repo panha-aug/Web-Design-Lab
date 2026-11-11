@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smilelab Cambodia - Sales Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="dashboard-container">
+    
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="../EX-4/smilelab-logo.jpg" alt="Smilelab logo" class="logo">
+        <h2 class="brand-name">Smilelab</h2>
+      </div>
+
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active">📊 Dashboard</a>
+        <a href="#" class="nav-item">📦 Products</a>
+        <a href="#" class="nav-item">🛒 Orders</a>
+        <a href="#" class="nav-item">👥 Customers</a>
+        <a href="#" class="nav-item">📈 Analytics</a>
+        <a href="#" class="nav-item">⚙️ Settings</a>
+      </nav>
+
+      <div class="sidebar-promo">
+        <p class="promo-title">Phnom Penh Hub</p>
+        <p class="promo-text">Express 2-hr delivery is active today.</p>
+        <button class="promo-btn">View Logistics</button>
+      </div>
+    </aside>
+
+
+    <main class="main-content">
+      
+
+      <header class="top-bar">
+        <div>
+          <h1>Store Overview</h1>
+          <p class="subtitle">Real-time oral care sales & stock monitoring</p>
+        </div>
+        <div class="search-box">
+          <input type="text" placeholder="Search orders or products...">
+        </div>
+      </header>
+
+
+      <section class="banner-card span-2">
+        <div class="banner-text">
+          <h2>Welcome back, Store Admin! 👋</h2>
+          <p>Smilelab monthly teeth whitening kit target is at <strong>85%</strong>. You're on track to break last month's record!</p>
+          <button class="banner-btn">Download Report</button>
+        </div>
+        <div class="banner-badge">
+          <span>🎯 Top Trend</span>
+          <strong>Teeth Whitening Kit</strong>
+        </div>
+      </section>
+
+
+      <section class="stats-grid span-2">
+        <div class="stat-card">
+          <span class="stat-icon">💰</span>
+          <div>
+            <p class="stat-label">Total Revenue</p>
+            <h3 class="stat-value">$14,850</h3>
+            <span class="stat-change positive">+18% this week</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">📦</span>
+          <div>
+            <p class="stat-label">Total Orders</p>
+            <h3 class="stat-value">648</h3>
+            <span class="stat-change positive">+8% vs yesterday</span>
+          </div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-icon">⚠️</span>
+          <div>
+            <p class="stat-label">Low Stock Alert</p>
+            <h3 class="stat-value">3 Items</h3>
+            <span class="stat-change warning">Action required</span>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="products-section span-2">
+        <div class="section-header">
+          <h3>Top Oral Care Products</h3>
+          <a href="#" class="see-all">View All Products →</a>
+        </div>
+
+        <div class="product-cards-grid">
+          <article class="card product-card">
+            <img src="../EX-4/whitening-kit.jpg" alt="Whitening kit" class="product-img">
+            <h4 class="card-title">Teeth Whitening kit</h4>
+            <p class="card-description">Effective whitening solution for a brighter smile.</p>
+            <div class="card-footer">
+              <span class="price">$18.00</span>
+              <button class="card-btn">Restock</button>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="card product-card">
+            <img src="../EX-4/toothpaste.jpg" alt="Whitening Toothpaste" class="product-img">
+            <h4 class="card-title">Whitening Toothpaste</h4>
+            <p class="card-description">A daily polish that scrubs away surface stains to brighten your smile.</p>
+            <div class="card-footer">
+              <span class="price">$5.50</span>
+              <button class="card-btn">Restock</button>
+            </div>
+          </article>
+
+          <!-- Product Card 3 -->
+          <article class="card product-card">
+            <img src="../EX-4/mint-washmouth.jpg" alt="Mint WashMouth" class="product-img">
+            <h4 class="card-title">Mint WashMouth</h4>
+            <p class="card-description">A refreshing splash that kills germs and instantly freezes away bad breath.</p>
+            <div class="card-footer">
+              <span class="price">$7.00</span>
+              <button class="card-btn">Restock</button>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+    <aside class="right-panel">
+      
+      <div class="widget-card user-profile">
+        <img src="../EX-4/admin.jpg" alt="Admin Avatar" class="avatar">
+        <div>
+          <h4>Panha Admin</h4>
+          <p class="user-role">Store Manager</p>
+        </div>
+      </div>
+
+
+      <div class="widget-card">
+        <h4>Inventory Levels</h4>
+        <div class="progress-item">
+          <div class="progress-labels">
+            <span>Whitening Toothpaste</span>
+            <span class="progress-val">85%</span>
+          </div>
+          <div class="progress-bar"><div class="fill" style="width: 85%;"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-labels">
+            <span>Mint WashMouth</span>
+            <span class="progress-val">40%</span>
+          </div>
+          <div class="progress-bar"><div class="fill warning" style="width: 40%;"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-labels">
+            <span>Sonic Electric Toothbrush</span>
+            <span class="progress-val">40%</span>
+          </div>
+          <div class="progress-bar"><div class="fill warning" style="width: 40%;"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-labels">
+            <span>Teeth Whitening Kit</span>
+            <span class="progress-val">15%</span>
+          </div>
+          <div class="progress-bar"><div class="fill danger" style="width: 15%;"></div></div>
+        </div>
+
+        <div class="progress-item">
+          <div class="progress-labels">
+            <span>Rashberry Mint WashMouth</span>
+            <span class="progress-val">15%</span>
+          </div>
+          <div class="progress-bar"><div class="fill danger" style="width: 15%;"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-labels">
+            <span>Water Flosser</span>
+            <span class="progress-val">15%</span>
+          </div>
+          <div class="progress-bar"><div class="fill danger" style="width: 15%;"></div></div>
+        </div>
+      </div>
+
+
+      <div class="widget-card">
+        <h4>Recent Orders</h4>
+        <ul class="order-list">
+          <li class="order-item">
+            <div>
+              <strong>#SL-2041</strong>
+              <p>Rachna • Prek Leap</p>
+            </div>
+            <span class="badge completed">Delivered</span>
+          </li>
+          <li class="order-item">
+            <div>
+              <strong>#SL-2042</strong>
+              <p>Dararit • Toul Kork</p>
+            </div>
+            <span class="badge pending">Shipping</span>
+          </li>
+          <li class="order-item">
+            <div>
+              <strong>#SL-2043</strong>
+              <p>Vatanak • BKK1</p>
+            </div>
+            <span class="badge completed">Delivered</span>
+          </li>
+        </ul>
+      </div>
+
+    </aside>
+
+  </div>
+
+</body>
+</html>
