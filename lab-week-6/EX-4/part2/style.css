@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #d3d3d3;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.wrapper {
+  width: 100%; 
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  width: clamp(300px, 100%, 800px);
+  height: 420px;
+  background-color: #c6e600;
+}
